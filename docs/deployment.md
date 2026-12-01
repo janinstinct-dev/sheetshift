@@ -27,7 +27,7 @@ in production.
 1. Fork or clone the repo.
 2. Create a Cloudflare Pages project connected to the repo.
 3. Set the build command, output directory and the variables above.
-4. Deploy. The first build produces `dist` with all 32 pages.
+4. Deploy. The first build produces `dist` with all 38 pages.
 5. Point a custom domain at the project if you have one, then set `SITE_URL` to it and
    redeploy so canonicals and the sitemap follow the new origin.
 
@@ -46,7 +46,7 @@ BASE=https://sheetshift-tools.pages.dev node test/e2e.js
 curl -s https://sheetshift-tools.pages.dev/sitemap.xml | grep -c '<loc>'
 ```
 
-Expect 122 passing checks and 37 URLs.
+Expect 122 passing checks and 38 URLs.
 
 ## Rolling back
 

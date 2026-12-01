@@ -74,3 +74,7 @@ Date: 28 Nov 2026. Site: https://sheetshift-tools.pages.dev (37 URLs).
 - Key file: https://sheetshift-tools.pages.dev/306f566ce95528d38e36b96efabeb39d.txt (public by design).
 - All 37 sitemap URLs submitted to api.indexnow.org: HTTP 202 (accepted). 202 means received, not indexed.
 - Sitemap resubmitted in Bing Webmaster Tools. Discovered-URL count will update after Bing processes it.
+
+## Tools we use page (1 Dec 2026)
+- Added /tools-we-use/ with a disclosed affiliate link to systeme.io (rel="sponsored noopener", opens in a new tab). Disclosure at the top of the page and next to the link.
+- Footer link added on every page. Sitemap is now 38 URLs.
