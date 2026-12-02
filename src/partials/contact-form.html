@@ -1,0 +1,23 @@
+<form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+  <input type="hidden" name="access_key" value="cd9d53cc-e90a-4a7c-8cb1-cedf6164768a">
+  <input type="hidden" name="subject" value="New message from SheetShift contact form">
+  <input type="hidden" name="from_name" value="SheetShift website">
+  <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+  <label>Name<input type="text" name="name" required maxlength="100"></label>
+  <label>Email<input type="email" name="email" required maxlength="150"></label>
+  <label>Message<textarea name="message" required rows="6" maxlength="3000"></textarea></label>
+  <p class="small muted">We only use your name and email to reply to your message. We do not share them.</p>
+  <button type="submit" class="btn btn-primary">Send message</button>
+  <p id="contact-result" role="status"></p>
+</form>
+<script>
+document.getElementById("contact-form").addEventListener("submit",async function(e){
+  e.preventDefault();var f=e.target,r=document.getElementById("contact-result"),b=f.querySelector("button");
+  b.disabled=true;r.textContent="Sending...";
+  try{var res=await fetch(f.action,{method:"POST",headers:{Accept:"application/json"},body:new FormData(f)});
+    var j=await res.json();
+    if(j.success){r.textContent="Thanks! Your message was sent. We will reply by email.";f.reset();}
+    else{r.textContent="Sorry, something went wrong. Please try again later.";}
+  }catch(err){r.textContent="Sorry, something went wrong. Please try again later.";}
+  b.disabled=false;});
+</script>
